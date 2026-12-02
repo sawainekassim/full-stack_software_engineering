@@ -11,13 +11,13 @@ interface CohortMember{
 const Mypofile:CohortMember={
 name:"kassim",
 location:"Garisa county",
-goals:["to become professional developer"],
-githubUrl:"https://github.com/sawainekassim"
+goals:["to become professional web developer","AI Engineer"],
+githubUrl:"https://github.com/kassimsawaine"
 }
 function introduce(member:CohortMember):string{
-    return `Hello ! ${member.name}.I am from ${member.location}.My goals are ${member.goals.join(", ")}.You can find me on github at ${member.githubUrl}`
+    return `Hello! my name is ${member.name}.I am from ${member.location}.My goals are ${member.goals.join(", ")}.You can find me on github at ${member.githubUrl}`
 }
 
-console.log(Mypofile)
+console.log(introduce(Mypofile))
 
 
