@@ -3,7 +3,7 @@ interface CohortMember{
     name:string,
     location:string,
     goals:string[],
-   githubUrl:string
+   githubUrl?:string
    
     
 
